@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Qualification",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["need", "budget", "timeline", "decision_maker", "company", "location", "contact_preference", "missing_critical", "sensitive", "opted_out"],
+  "properties": {
+    "need": {"type": ["string", "null"]},
+    "budget": {"type": ["string", "null"]},
+    "timeline": {"type": ["string", "null"]},
+    "decision_maker": {"type": ["boolean", "null"]},
+    "company": {"type": ["string", "null"]},
+    "location": {"type": ["string", "null"]},
+    "contact_preference": {"type": ["string", "null"]},
+    "missing_critical": {"type": "array", "items": {"enum": ["need", "budget", "timeline", "contact"]}},
+    "sensitive": {"type": "boolean"},
+    "opted_out": {"type": "boolean"}
+  }
+}
