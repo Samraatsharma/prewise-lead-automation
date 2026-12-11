@@ -1,0 +1,124 @@
+{
+  "dataset_size": 36,
+  "variant_a": {
+    "accuracy": 0.9722222222222222,
+    "confusion_matrix": {
+      "Hot": {
+        "Hot": 12,
+        "Warm": 0,
+        "Cold": 0
+      },
+      "Warm": {
+        "Hot": 1,
+        "Warm": 11,
+        "Cold": 0
+      },
+      "Cold": {
+        "Hot": 0,
+        "Warm": 0,
+        "Cold": 12
+      }
+    },
+    "per_class": {
+      "Hot": {
+        "precision": 0.9230769230769231,
+        "recall": 1.0
+      },
+      "Warm": {
+        "precision": 1.0,
+        "recall": 0.9166666666666666
+      },
+      "Cold": {
+        "precision": 1.0,
+        "recall": 1.0
+      }
+    },
+    "field_accuracy": 0.8888888888888888,
+    "field_assertions": 36,
+    "latency_ms_per_lead": 0.027102999999999773,
+    "cost_per_lead_usd": 0.0,
+    "evaluated": 36,
+    "misclassified": [
+      {
+        "id": "noise-5",
+        "expected": "Warm",
+        "predicted": "Hot",
+        "message": "Namaste, we need help with website development for our clinic, budget 1 lakh, urgent."
+      }
+    ]
+  },
+  "variant_b": {
+    "accuracy": 0.9166666666666666,
+    "confusion_matrix": {
+      "Hot": {
+        "Hot": 9,
+        "Warm": 3,
+        "Cold": 0
+      },
+      "Warm": {
+        "Hot": 0,
+        "Warm": 12,
+        "Cold": 0
+      },
+      "Cold": {
+        "Hot": 0,
+        "Warm": 0,
+        "Cold": 12
+      }
+    },
+    "per_class": {
+      "Hot": {
+        "precision": 1.0,
+        "recall": 0.75
+      },
+      "Warm": {
+        "precision": 0.8,
+        "recall": 1.0
+      },
+      "Cold": {
+        "precision": 1.0,
+        "recall": 1.0
+      }
+    },
+    "field_accuracy": 0.8888888888888888,
+    "field_assertions": 36,
+    "latency_ms_per_lead": 0.011083333333332853,
+    "cost_per_lead_usd": 0.0,
+    "evaluated": 36,
+    "misclassified": [
+      {
+        "id": "noise-1",
+        "expected": "Hot",
+        "predicted": "Warm",
+        "message": "Need websiet for shop, budjet \u20b980000, urjent this week. I own it."
+      },
+      {
+        "id": "noise-2",
+        "expected": "Hot",
+        "predicted": "Warm",
+        "message": "Hume apni company ke liye website chahiye, budget 2 lakh, urgent hai."
+      },
+      {
+        "id": "noise-4",
+        "expected": "Hot",
+        "predicted": "Warm",
+        "message": "I run a small business and am the founder. We need an AI workflow for customer intake, budget \u20b9250000, launch next month."
+      }
+    ]
+  },
+  "comparison": {
+    "A_accuracy": 0.9722222222222222,
+    "B_accuracy": 0.9166666666666666,
+    "A_hot_recall": 1.0,
+    "B_hot_recall": 0.75,
+    "winner": "A"
+  },
+  "workflow_checks": {
+    "records_seen": 36,
+    "cross_source_duplicates_resolved": 1,
+    "idempotent_replay_suppressed": true,
+    "distinct_leads_after_run": 35,
+    "outbox_messages": 23,
+    "route_score_matches": 35
+  }
+}
