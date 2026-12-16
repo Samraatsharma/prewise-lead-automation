@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.env
+data/crm.db
+data/*.db
+*.db-journal
+eval/results.json
+.DS_Store
+*.mp4
+
