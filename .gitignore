@@ -9,5 +9,4 @@ data/*.db
 *.db-journal
 eval/results.json
 .DS_Store
-*.mp4
 
